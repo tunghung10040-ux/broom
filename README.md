@@ -1,35 +1,84 @@
 # Broom
 
-**Dọn máy gọn gàng, an toàn và dễ hiểu.**  
-*Tidy your computer safely and simply.*
+**Dọn máy tính gọn gàng, an toàn và dễ hiểu.**  
+*Tidy your Windows computer safely and simply.*
 
-📥 **[Tải về phiên bản mới nhất / Download Latest (Broom-Setup-1.0.zip)](https://github.com/tunghung10040-ux/broom/releases/download/v1.0/Broom-Setup-1.0.zip)**
+🌐 **Ngôn ngữ / Language:** [Tiếng Việt](#tiếng-việt) | [English](#english)
 
----
+📥 **[Tải về phiên bản mới nhất / Download Latest](https://github.com/tunghung10040-ux/broom/releases/latest)**
 
-### Giới thiệu / Overview
-Broom (bản chạy ngay portable 34,3 MB, không cần cài đặt) tìm file bị trùng, chỉ ra những gì đang chiếm dung lượng ổ đĩa và dọn dẹp file thừa của dự án lập trình trên Windows 10/11 (cần WebView2). Bạn luôn được xem danh sách chi tiết trước khi quyết định dời hoặc xóa. Hoạt động hoàn toàn offline và không gửi dữ liệu đi đâu.
-
-*Broom (34.3 MB portable executable, no installation required) finds duplicate files, shows what is taking up disk space, and clears leftovers from coding projects on Windows 10/11 (requires WebView2). You always review the list before anything is moved or deleted. 100% offline with zero data sent anywhere.*
-
-### Tính năng nổi bật / Highlights
-* **Tìm file trùng / Duplicate Finder:** Phát hiện file y hệt nhau, ảnh và video trông giống nhau *(so sánh video giống nhau cần cài thêm `ffmpeg`)*.
-* **Cái gì chiếm chỗ? / Space Analyzer:** Hiển thị thư mục và file nặng nhất, lối tắt hỏng (broken shortcuts) và thư mục trống.
-* **Dành cho lập trình viên / For Programmers:** Quét và dọn dẹp các thư mục tạm, file thừa sinh ra trong quá trình lập trình.
-* **Lấy lại file / Put Files Back:** Hỗ trợ chuyển vào Thùng rác và khôi phục file trùng đã dời về lại vị trí ban đầu.
-* **Giao diện & Ngôn ngữ / UI & Languages:** Tiến trình thời gian thực có nút Dừng quét; giao diện Sáng, Tối, Theo máy; hỗ trợ Tiếng Việt và Tiếng Anh.
-
-### Hướng dẫn sử dụng / How to Use
-1. **Khởi chạy / Launch:** Mở trực tiếp `Broom.exe` *(nếu Windows hiển thị cảnh báo tệp chưa ký số, chọn **More info** → **Run anyway** nếu tải từ nguồn chính thức)*.
-2. **Chọn chức năng / Pick a page:** Chọn một mục ở thanh điều hướng bên trái.
-3. **Chọn thư mục & Quét / Scan:** Chọn thư mục cần kiểm tra và bấm nút màu xanh để bắt đầu.
-4. **Kiểm tra & Xử lý / Review & Clean:** Xem kỹ danh sách kết quả trước khi đồng ý dời hoặc xóa. Nếu muốn khôi phục file trùng đã dời, vào mục **Lấy lại file** (*Put files back*).
-
-### Lưu ý & Hạn chế / Notes & Limits
-* **An toàn dữ liệu / Data safety:** Xóa hẳn thì không thể lấy lại được. Ổ đĩa chỉ trống thêm dung lượng sau khi bạn dọn Thùng rác.
-* **Phạm vi quét / Scan scope:** Không nên tìm file trùng trong thư mục cài đặt phần mềm hoặc trò chơi. Tùy chọn Thùng rác không áp dụng cho USB và ổ đĩa mạng.
+<!-- Kéo thả ảnh chụp giao diện vào đây khi sửa file trên GitHub -->
 
 ---
 
-### Bản quyền / License
-Phát triển bởi **Bokkie** © 2026. Phân phối theo giấy phép [MIT License](LICENSE).
+## Tiếng Việt
+
+### Giới thiệu
+Broom giúp bạn tìm file trùng, xem thứ gì đang chiếm ổ đĩa, dọn file thừa và quản lý app khởi động cùng máy. Dành cho Windows 10/11 (64-bit).
+
+### Tính năng nổi bật
+* **File trùng:** Tìm file y hệt, ảnh và video trông giống nhau. Bản thừa được dời riêng và lấy lại được.
+* **Cái gì chiếm chỗ:** Biểu đồ dung lượng, file nặng, thư mục trống, lối tắt hỏng, file sai loại.
+* **Dọn an toàn:** Chuyển vào Thùng rác, dọn file thừa của dự án lập trình, file Windows Update và WinSxS.
+* **Khởi động cùng máy:** Giải thích dễ hiểu, bật hoặc tắt mà không gỡ app.
+* **Gỡ app thừa và quyền riêng tư:** Xem trước, tạo điểm khôi phục, nhãn mức an toàn.
+* **Zalo, Telegram:** Đo dung lượng đang chiếm, không tự xoá dữ liệu chat.
+* **Giao diện và ngôn ngữ:** Sáng, Tối, Theo máy; Tiếng Việt và Tiếng Anh.
+
+### Hướng dẫn sử dụng
+1. **Cài đặt:** Giải nén `Broom-Setup-1.0.zip` và chạy `Broom-Setup-1.0.exe` (không cần quyền Admin). Nếu Windows SmartScreen cảnh báo, bấm **More info** -> **Run anyway**.
+2. **Chọn chức năng** ở thanh bên trái.
+3. **Chọn thư mục** cần kiểm tra rồi bấm nút màu xanh.
+4. **Xem kỹ kết quả** trước khi đồng ý dời hoặc xoá.
+
+### Lưu ý & Câu hỏi thường gặp
+* **Quyền riêng tư:** File được xử lý trên máy bạn. App chỉ kết nối mạng để kiểm tra cập nhật qua GitHub và gửi phản hồi khi bạn bấm **Gửi** (gồm nội dung, thông tin liên hệ và ảnh bạn chọn).
+* **Xoá hẳn thì không lấy lại được.** App đã gỡ phải cài lại từ Microsoft Store.
+* **Trước khi gỡ app hoặc đổi thiết lập,** hãy đồng ý tạo điểm khôi phục.
+* **So video giống nhau** cần cài thêm FFmpeg.
+* **Máy cần có** Microsoft Edge WebView2 (thường có sẵn).
+
+---
+
+## English
+
+### Overview
+Broom finds duplicate files, shows what takes up disk space, clears leftovers and manages startup apps. For Windows 10/11 (64-bit).
+
+### Key Features
+* **Duplicates:** Finds identical files and look-alike photos and videos. Extra copies are moved aside and can be restored.
+* **Disk usage:** Space map, large files, empty folders, broken shortcuts, wrong file types.
+* **Safe cleanup:** Recycle Bin option, developer project leftovers, Windows Update files and WinSxS.
+* **Startup apps:** Plain explanations; turn off without uninstalling.
+* **Debloat and privacy:** Preview, restore point, safety labels.
+* **Zalo, Telegram:** Shows how much space they use; never deletes chat data.
+* **UI & Languages:** Light, Dark and System themes; Vietnamese and English.
+
+### How to Use
+1. **Install:** Extract `Broom-Setup-1.0.zip` and run `Broom-Setup-1.0.exe` (no Admin rights required). If Windows SmartScreen warns you, click **More info** -> **Run anyway**.
+2. **Pick a tool** in the left sidebar.
+3. **Choose a folder** and click the blue button.
+4. **Review the results** before you agree to move or delete anything.
+
+### Notes & FAQ
+* **Privacy:** Files are processed on your device. The app only goes online to check GitHub for updates and to send feedback when you click **Send** (your text, contact details and chosen images).
+* **Delete for good cannot be undone.** Removed apps must be reinstalled from Microsoft Store.
+* **Before removing apps or changing settings,** accept the restore point.
+* **Comparing similar videos** requires FFmpeg.
+* **Requires** Microsoft Edge WebView2 (usually preinstalled).
+
+---
+
+## Chạy từ mã nguồn / Run from source
+
+```
+pip install pywebview pillow
+python broom_web.py
+```
+
+Đóng gói / Build: `dong_goi.bat` → Inno Setup (`broom.iss`) → `python phat_hanh.py`
+
+## Ghi công & Bản quyền / Credits & License
+Phát triển bởi **Bokkie** / Developed by **Bokkie**. [MIT License](LICENSE).
+
+Font [Be Vietnam Pro](fonts/OFL.txt): SIL Open Font License. Built with pywebview and Pillow.
