@@ -1,5 +1,6 @@
 {
   "version": "1.0",
   "is_critical": false,
-  "download_url": "https://github.com/tunghung10040-ux/broom/releases/download/v1.0/Broom-Setup-1.0.exe"
+  "download_url": "https://github.com/tunghung10040-ux/broom/releases/download/v1.0/Broom-Setup-1.0.zip",
+  "sha256": "3b87be6de7b24202aa952cd7b383d97679c828f9b05930e1541ba87c00308ccb"
 }
