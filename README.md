@@ -3,7 +3,7 @@
 **Dọn máy gọn gàng, an toàn và dễ hiểu.**  
 *Tidy your computer safely and simply.*
 
-📥 **[Tải về phiên bản mới nhất / Download Latest (Broom.exe)](https://github.com)**
+📥 **[Tải về phiên bản mới nhất / Download Latest (Broom-Setup-1.0.zip)](https://github.com/tunghung10040-ux/broom/releases/download/v1.0/Broom-Setup-1.0.zip)**
 
 ---
 
