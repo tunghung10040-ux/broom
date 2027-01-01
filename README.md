@@ -10,7 +10,6 @@
 <!-- Kéo thả ảnh chụp giao diện vào đây khi sửa file trên GitHub -->
 <img width="1109" height="811" alt="image" src="https://github.com/user-attachments/assets/4ab2a48e-7893-4f0c-833e-56f8eeb517f9" />
 
-
 ---
 
 ## Tiếng Việt
@@ -39,6 +38,19 @@ Broom giúp bạn tìm file trùng, xem thứ gì đang chiếm ổ đĩa, dọn
 * **Trước khi gỡ app hoặc đổi thiết lập,** hãy đồng ý tạo điểm khôi phục.
 * **So video giống nhau** cần cài thêm FFmpeg.
 * **Máy cần có** Microsoft Edge WebView2 (thường có sẵn).
+
+### 🛠️ Công cụ trực tuyến miễn phí khác
+Khám phá thêm bộ công cụ tiện ích web hoàn toàn miễn phí tại **[Bokkie Tools](https://tools.bokkie.workers.dev/#/)** — hỗ trợ xử lý nhanh nhiều tác vụ trực tiếp trên trình duyệt mà không cần cài đặt.
+
+## Chạy từ mã nguồn
+```
+pip install pywebview pillow
+python broom_web.py
+```
+Đóng gói: `dong_goi.bat` → Inno Setup (`broom.iss`) → `python phat_hanh.py`
+
+## Ghi công & Bản quyền 
+Phát triển bởi **Bokkie**. [MIT License](LICENSE).
 
 ---
 
@@ -71,16 +83,14 @@ Broom finds duplicate files, shows what takes up disk space, clears leftovers an
 
 ---
 
-## Chạy từ mã nguồn / Run from source
-
+## Run from source
 ```
 pip install pywebview pillow
 python broom_web.py
 ```
+Build: `dong_goi.bat` → Inno Setup (`broom.iss`) → `python phat_hanh.py`
 
-Đóng gói / Build: `dong_goi.bat` → Inno Setup (`broom.iss`) → `python phat_hanh.py`
-
-## Ghi công & Bản quyền / Credits & License
-Phát triển bởi **Bokkie** / Developed by **Bokkie**. [MIT License](LICENSE).
+## Credits & License
+Developed by **Bokkie**. [MIT License](LICENSE).
 
 Font [Be Vietnam Pro](fonts/OFL.txt): SIL Open Font License. Built with pywebview and Pillow.
