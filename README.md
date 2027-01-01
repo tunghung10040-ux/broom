@@ -8,6 +8,8 @@
 📥 **[Tải về phiên bản mới nhất / Download Latest](https://github.com/tunghung10040-ux/broom/releases/latest)**
 
 <!-- Kéo thả ảnh chụp giao diện vào đây khi sửa file trên GitHub -->
+<img width="1109" height="811" alt="image" src="https://github.com/user-attachments/assets/4ab2a48e-7893-4f0c-833e-56f8eeb517f9" />
+
 
 ---
 
